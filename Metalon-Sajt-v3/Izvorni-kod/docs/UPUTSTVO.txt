@@ -1,0 +1,86 @@
+METALON — UPUTSTVO ZA SAJT v3
+Verzija: 28.12.2026.
+
+Online pregled:
+https://metalon-lasersko-secenje.sasabns.chatgpt.site
+
+1. POKRETANJE I OBJAVLJIVANJE
+
+Raspakujte ceo ZIP i otvorite index.html iz foldera sajta. U razvojnom repozitorijumu početna stranica je dist/index.html. Ne otvarajte HTML direktno iz ZIP prozora.
+
+Za pregled sajta nisu potrebni instalacija, server ni build. Stranice, slike, logo, fontovi, navigacija, izbor materijala, uvećavanje fotografija i priprema upita rade lokalno. Telefon i e-mail koriste aplikacije uređaja; mape i spoljni sajtovi zahtevaju internet.
+
+Za statički hosting prenesite sadržaj foldera dist u javni koren hostinga. index.html mora biti u korenu. Uključite HTTPS. Folder docs, izvorni generator, site-config.json i materijali za održavanje ne pripadaju javnom sadržaju sajta.
+
+2. STRANICE
+
+index.html — početna
+usluge.html — usluge i vrste metalnih elemenata
+tehnologija.html — materijali, laser, debljine i specifikacija
+galerija.html — pregled projekata; trenutno kartica Piccante
+piccante.html — opis projekta Piccante i šest fotografija pripreme i panela
+nas-pogon.html — podaci o pogonu i šest fotografija opreme i prostora
+o-nama.html — METALON i veza sa Bulevar Company
+kontakt.html — kontakt podaci, lokacija i priprema upita
+
+Paket sadrži osam sadržajnih stranica i pomoćnu 404.html stranicu.
+
+3. IZVORI I IZMENE
+
+build_site.py — generator HTML stranica, zajedničkog zaglavlja i podnožja, SEO podataka, robots.txt i sitemap.xml.
+docs/content-v2.json — naslovi, opisi, uvodni tekstovi, sadržaj projekata i liste fotografija. Deo teksta i strukture i dalje je direktno u generatoru.
+docs/photos.json — nazivi i dimenzije fotografija, manje verzije, opisi i podaci o poreklu.
+site-config.json — osnovni URL sajta i link ka mapi.
+docs/hero-images.json — dimenzije i izvori novih naslovnih vizuala za O nama i Kontakt.
+dist/assets/site.css — izgled i responsive raspored; v2 dopune su označene na kraju fajla.
+dist/assets/site.js — meni, galerija, izbor materijala, kopiranje i priprema upita.
+dist/assets/images — fotografije.
+dist/assets/brand — logo i favicon.
+
+Posle izmene izvora, iz korena razvojnog repozitorijuma pokrenite:
+python3 build_site.py
+
+Potreban je Python 3, bez dodatnih Python biblioteka. Komanda obnavlja HTML i SEO fajlove u dist. Ručne izmene generisanog HTML-a mogu biti izgubljene pri sledećem pokretanju. CSS, JavaScript i slike uređuju se u svojim fajlovima. Posle izmene otvorite dist/index.html i proverite relevantne stranice.
+
+4. URL, MAPA I KONTAKTI
+
+site-config.json sadrži:
+- site_url: puna HTTPS adresa sajta, bez putanje pojedinačne stranice;
+- map_url: odabrani link do lokacije na Google Maps.
+
+Pri promeni hostinga ili domena izmenite site_url i ponovo pokrenite generator. On iz iste vrednosti pravi canonical, og:url, apsolutni og:image, URL-ove u strukturiranim podacima, sitemap.xml i adresu sitemap-a u robots.txt. Konačne stranice iz dist prenesite na odgovarajući hosting.
+
+Za korekciju lokacije izmenite map_url, pa obnovite sajt. Time se isti link koristi u kontaktu, pogonu, podnožju i strukturiranim podacima. Proverite da mapa otvara željenu lokaciju. Tekstualna adresa na stranici uređuje se zasebno u build_site.py.
+
+E-mail i telefon nisu polja site-config.json. Pri promeni kontakata izmenite EMAIL i PHONE u build_site.py i dist/assets/site.js. U generatoru proverite i sve tel: linkove i telephone u strukturiranim podacima, jer je broj upisan i neposredno u tim mestima. Zatim obnovite HTML.
+
+Kontakt forma nema serversko slanje. „Pripremi upit“ prikazuje pripremljeni tekst. „Nastavi na e-mail“ otvara podrazumevanu e-mail aplikaciju preko mailto linka. Posetilac tamo dodaje crtež i ostale priloge i potvrđuje slanje. „Kopiraj tekst upita“ je alternativa ako e-mail aplikacija nije podešena. Sajt ne čuva upite u bazi. Za direktno slanje sa sajta potrebno je zasebno uvesti i podesiti servis ili serverski endpoint.
+
+5. DODAVANJE FOTOGRAFIJA U GALERIJU
+
+1. Pripremite veliki WebP i manje verzije širine 768 i 1024 px, uz očuvanje odnosa stranica. Koristite kratke nazive bez razmaka, npr. novi-panel.webp, novi-panel-768.webp i novi-panel-1024.webp. Smestite ih u dist/assets/images.
+2. U docs/photos.json dodajte zapis po postojećem primeru. Za prikaz su potrebni filename, thumbnail, medium, width, height, thumbnailWidth i alt. Dimenzije moraju odgovarati stvarnim fajlovima; medium verzija u sadašnjem generatoru ima širinu 1024 px. Sačuvajte i podatke o izvoru i obradi.
+3. U odgovarajuću listu u docs/content-v2.json dodajte image, title i alt. Piccante koristi piccante_gallery, a pogon workshop_gallery. image mora odgovarati filename vrednosti iz photos.json.
+4. U piccante_page() ili workshop_page() u build_site.py dopunite i listu ordered: njome je izričito određen izbor i redosled slika. Samo dodavanje zapisa u JSON ne ubacuje fotografiju u prikaz.
+5. Obnovite HTML i proverite sliku u galeriji i njen veliki prikaz.
+
+Za novu galeriju koristite funkciju story_gallery(items). Ona pravi photo-story-grid i linkove sa data-lightbox i data-title. Stranica mora biti pozvana sa page(..., dialog=True). Fotografije u ovim galerijama zadržavaju ceo portretni kadar; ispod njih nema figcaption natpisa. title služi uvećanom prikazu, a alt opisu sadržaja fotografije. Ne dodajte stare gallery-card stilove u novu galeriju.
+
+6. DODAVANJE NOVOG PROJEKTA
+
+Pregled projekata nije automatski CMS. gallery_page() trenutno ručno sastavlja Piccante karticu; promena objekta project_card u JSON-u sama po sebi ne dodaje još jednu karticu.
+
+1. Pripremite fotografije i njihove metapodatke prema prethodnom odeljku.
+2. U docs/content-v2.json dodajte novu stranicu u pages, npr. novi-projekat.html, sa title, description, h1 i intro. Dodajte sadržaj projekta i njegovu listu slika po postojećem primeru.
+3. U build_site.py napravite funkciju nove projektne stranice po obrascu piccante_page(). Povežite njen sadržaj i listu fotografija; završite je pozivom page('novi-projekat.html', ..., dialog=True). Dodajte funkciju u završnu petlju koja generiše stranice.
+4. U gallery_page() dodajte drugi article.project-feature sa fotografijom, naslovom, opisom, činjenicama i linkom na novu stranicu. Koristite project-feature-image, project-feature-copy i dl.project-facts. Svaki par činjenica treba da bude u zasebnom div elementu sa dt i dd. Slika i dugme moraju voditi na istu projektnu stranicu.
+5. U heading() dopunite covers mapu nazivom projekta, njegovim HTML fajlom, naslovnom fotografijom i položajem kadra. U page() dopunite labels, aktivnu navigaciju „Naši radovi“, projektnu putanju i izbor og:image za novi projekat. Postojeća posebna pravila za Piccante ne primenjuju se automatski na drugu stranicu.
+6. Obnovite sajt i proverite oba linka kartice, breadcrumb putanju, galeriju, mobilni prikaz i SEO podatke. Sitemap uključuje stranice iz CONTENT['pages']; u toj listi treba da budu samo stranice koje generator zaista napravi.
+
+Za razmak između više projektnih kartica koristite postojeće sekcije ili dopunite CSS. Ne uvodite novi vizuelni stil za svaku karticu.
+
+7. SLIKE I ZAVRŠNA PROVERA
+
+Obrađene fotografije pogona i Piccante panela potiču od dostavljenih snimaka. AI obrada može promeniti sitne etikete i fine teksture; izvorni snimci ostaju merodavni za tehničke detalje. Ilustrativni prikazi lasera i ravnih metalnih delova nisu fotografije novih izvedenih projekata. Veliki 4K izvozi su uvećane verzije, a ne izvorne 4K fotografije. Poreklo i rezolucije navedeni su u docs/image-sources.txt, docs/obrada-fotografija.txt i docs/photos.json.
+
+Pre isporuke proverite navigaciju na telefonu, pune kadrove u galerijama, otvaranje i zatvaranje velikih fotografija, telefon, mapu, e-mail pripremu i canonical adresu. Za objavu koristite dist, a dokumentaciju i izvore čuvajte odvojeno od javnog sadržaja.

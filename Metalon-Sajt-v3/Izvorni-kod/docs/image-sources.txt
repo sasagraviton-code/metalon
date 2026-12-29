@@ -1,0 +1,23 @@
+METALON — poreklo i rezolucija ilustrativnih slika
+Datum: 28.12.2026.
+
+laser-hero-original.png i laser-details-original.png
+Izvor: AI generisane ilustracije procesa laserskog secenja, napravljene za ovaj sajt pomocu Imagegen alata.
+Izvorna rezolucija obe slike: 1672 x 941 px.
+
+Web izvodi se nalaze u dist/assets/images:
+- 960 px: smanjen optimizovan WebP
+- 1672 px: originalna rezolucija, optimizovan WebP
+- 2560 px (hero) i 3840 px (hero/details): uvecani izvodi metodom Lanczos3, bez promene sadrzaja
+
+Izvodi sirine 3840 px imaju 3840 x 2161 px, zbog ocuvanog originalnog odnosa stranica. To su uvecani 4K izvodi, a ne izvorne 4K fotografije. Izvorni detalj ogranicen je rezolucijom generisanih originala.
+
+Ove dve ilustracije nisu dokumentarne fotografije odredjenog izvedenog posla ili tacnog modela masine. Fotografije masine i Piccante panela koje je dostavio korisnik su odvojeni, stvarni izvori.
+
+Logo je originalni generisani koncept METALON. SVG verzije su precizna vektorska interpretacija monograma i geometrijskog natpisa. Natpis je pretvoren u putanje; za prikaz nije potreban instaliran font.
+
+Javne galerije sadrže 12 AI-asistiranih retuša stvarnih snimaka naručioca: šest Piccante i šest pogon. Kompletan originalni fotografski paket sadrži 13 snimaka. Fotografija operatera DSC01675 je uklonjena sa sajta na zahtev naručioca; zadržana je u izvornoj arhivi. Glavni prizori i Piccante panel su očuvani, uz moguće promene sitnih etiketa, teksta ekrana i finih tekstura. Originali su uključeni u poseban fotografski paket. Detalji i rezolucije nalaze se u obrada-fotografija.txt i photos.json.
+
+METALON v2 header: metal-parts — original generated image, native 1822 × 863. Web exports 960 / 1822 / 3840 px (3840 export resized). Decorative generic flat laser-cut components, not a documented customer project.
+
+METALON v3 headers: about-metal — generated generic flat steel elements and CNC interior, native 1672 × 941; contact-project — generated anonymous two-person project discussion (torsos/hands only), native 1774 × 887. Both have 960 / 1920 / 3840 px WebP exports; the larger exports are resized. No identities or actual staff membership are implied. Source originals retained in brand-assets, outside public dist.

@@ -1,0 +1,444 @@
+{
+  "pages": {
+    "index.html": {
+      "title": "Lasersko sečenje metala u Novom Sadu",
+      "description": "Lasersko sečenje crnog lima, inoxa i aluminijuma u Novom Sadu. METALON izrađuje nosače, prirubnice, anker ploče i metalne panele po vašem crtežu.",
+      "h1": "Metal dobija<br>pravi oblik.",
+      "intro": "Lasersko sečenje limova i izrada metalnih elemenata po vašem crtežu. U našem pogonu u Novom Sadu oblikujemo crni lim, inox i aluminijum za konstrukcije, proizvodnju i metalne natpise."
+    },
+    "usluge.html": {
+      "title": "Lasersko sečenje limova i metalnih elemenata",
+      "description": "Sečenje limova, anker ploča, ravnih nosača, prirubnica i metalnih natpisa. METALON, Novi Sad: pojedinačni delovi i serije prema vašoj dokumentaciji.",
+      "h1": "Precizno sečenje.<br>Široka primena.",
+      "intro": "Izrađujemo ravne metalne elemente za konstrukcije, proizvodnju, signalizaciju i uređenje prostora. Od jednog dela do kompleta pozicija, polazimo od vašeg crteža, materijala i namene."
+    },
+    "tehnologija.html": {
+      "title": "Materijali i fiber laser 6 kW",
+      "description": "Crni lim, inox i aluminijum. Upoznajte METALON fiber laser CHI-TECH CT3015D od 6 kW, radni format 3000 × 1500 mm i mogućnosti sečenja limova.",
+      "h1": "Snaga lasera.<br>Mogućnosti metala.",
+      "intro": "Na CNC fiber laseru CHI-TECH CT3015D od 6 kW sečemo ravne limove u radnom formatu 3.000 × 1.500 mm. Izbor materijala, debljine i oblika povezuje zahteve vašeg projekta sa načinom izrade."
+    },
+    "galerija.html": {
+      "title": "Naši radovi — lasersko sečenje metala",
+      "description": "Pogledajte kako nastaje metalni panel za totem restorana Piccante: od pripreme crteža do isečenog elementa u pogonu METALON u Novom Sadu.",
+      "h1": "Naši radovi.<br>Metal sa namenom.",
+      "intro": "Kroz konkretan projekat predstavljamo naš pristup laserskom sečenju: pripremu crteža, rad sa limom i izrađeni element. Upoznajte panel za reklamni totem restorana Piccante."
+    },
+    "piccante.html": {
+      "title": "Piccante — metalni panel za totem",
+      "description": "Izrada metalnog panela sa logotipom i natpisom restorana Piccante. Pogledajte pripremu i lasersko sečenje panela za totem u pogonu METALON.",
+      "h1": "Piccante.<br>Identitet u metalu.",
+      "intro": "Metalni panel za reklamni totem restorana Piccante, sa laserski isečenim logotipom i natpisom. Projekat spaja prepoznatljiv vizuelni motiv sa mogućnostima obrade ravnog lima."
+    },
+    "nas-pogon.html": {
+      "title": "Pogon za lasersko sečenje u Novom Sadu",
+      "description": "Upoznajte METALON pogon u Privrednikovoj 1, Novi Sad: fiber laser 6 kW, pripremu limova i prostor u kome nastaju metalni elementi po crtežu.",
+      "h1": "Upoznajte<br>naš pogon.",
+      "intro": "Na adresi Privrednikova 1, u industrijskoj zoni Novog Sada, pripremamo i laserski sečemo metalne limove. Pogledajte opremu i radni prostor u kome vaš crtež dobija svoj oblik u metalu."
+    },
+    "o-nama.html": {
+      "title": "O nama — Bulevar Company",
+      "description": "METALON je ogranak mašinskog sektora kompanije Bulevar Company d.o.o. Novi Sad. Lasersko sečenje limova i izrada metalnih elemenata po crtežu u Novom Sadu.",
+      "h1": "Metal. Ljudi.<br>Jasna namera.",
+      "intro": "METALON je ogranak mašinskog sektora kompanije Bulevar Company d.o.o. Novi Sad, posvećen laserskom sečenju limova i pripremi metalnih elemenata za konstrukcije, proizvodnju i signalizaciju."
+    },
+    "kontakt.html": {
+      "title": "Kontakt i ponuda za lasersko sečenje",
+      "description": "Kontaktirajte METALON: +381 64 82 60 465, boban.petrovic@bulevar-company.rs. Privrednikova 1, Novi Sad. Pošaljite crtež i zatražite ponudu.",
+      "h1": "Dobar projekat<br>počinje razgovorom.",
+      "intro": "Pošaljite nam crtež ili skicu, vrstu materijala, debljinu i potrebnu količinu. Razmotrićemo vaš zahtev i dogovoriti detalje izrade, ponudu i rok."
+    }
+  },
+  "about": {
+    "heading": "Deo Bulevar Company.<br>Fokus na metalne elemente.",
+    "lead": "METALON je ogranak mašinskog sektora kompanije Bulevar Company d.o.o. Novi Sad. Naš posao je da tehnički crtež, oblik i namenu povežemo u metalni element spreman za sledeću fazu vašeg projekta.",
+    "paragraphs": [
+      "U našem pogonu u Novom Sadu bavimo se laserskim sečenjem ravnih limova i pripremom delova od crnog lima, inoxa i aluminijumskih legura. Izrađujemo nosače, anker ploče, prirubnice, poklopce i spojne elemente, kao i metalne natpise, logotipe i panele za reklamne toteme. Svaki od tih elemenata polazi od konkretnog zahteva: gde će se koristiti, kako treba da izgleda i koje mesto ima u celini.",
+      "Usluge su namenjene preduzećima, izvođačima, radionicama i naručiocima kojima su potrebni delovi po crtežu. Radimo pojedinačne komade i serije, kao i komplete limenih pozicija za prefabrikaciju. Kada je element deo većeg sklopa, važno nam je da razumemo njegovu ulogu i podatke potrebne za izradu.",
+      "Zato saradnju započinjemo razgovorom i pregledom dokumentacije. Usaglašavamo vrstu i debljinu materijala, dimenzije, količinu i zahteve projekta. Na toj osnovi pripremamo ponudu i dogovaramo rok, a zatim pristupamo pripremi programa i sečenju. Ako imate skicu umesto gotovog crteža, pošaljite je sa osnovnim merama i opisom namene kako bismo dogovorili sledeći korak.",
+      "Osnova našeg pogona je CNC fiber laser CHI-TECH CT3015D, sa Maxphotonics izvorom snage 6 kW i radnim formatom 3.000 × 1.500 mm. Ta oprema omogućava izradu različitih kontura, otvora i proreza u ravnom limu. Od jednostavne ploče do panela sa natpisom, način pripreme povezujemo sa oblikom koji treba izraditi.",
+      "METALON posluje u okviru Bulevar Company d.o.o. Novi Sad, na adresi Privrednikova 1 u industrijskoj zoni Novog Sada. Za upite i dogovor o izradi možete se obratiti Bobanu Petroviću. Pošaljite nam svoj projekat da zajedno definišemo materijal, obim posla i naredne korake."
+    ]
+  },
+  "workshop": {
+    "heading": "Od pripreme lima<br>do izrađenog elementa.",
+    "lead": "Pogon METALON u Novom Sadu okuplja pripremu za sečenje, rad na CNC fiber laseru i rukovanje izrađenim metalnim elementima.",
+    "paragraphs": [
+      "U središtu pogona nalazi se CHI-TECH CT3015D, fiber laser sa Maxphotonics izvorom snage 6 kW. Radni format od 3.000 × 1.500 mm namenjen je obradi ravnih limova. Na njemu izrađujemo spoljašnje konture, unutrašnje otvore i proreze, od pojedinačnih delova do više pozicija raspoređenih na tabli.",
+      "Pre sečenja pripremamo crtež i program rada, uz podatke o materijalu, debljini i potrebnoj količini. Upravljački sistem CypCut omogućava pripremu putanje i praćenje rada mašine. Ovaj deo postupka povezuje dokumentaciju naručioca sa elementom koji treba izraditi.",
+      "Mašina je opremljena zaštitnom kabinom, izmenjivim radnim stolovima i laserskom glavom sa automatskim fokusiranjem. Fotografije prikazuju opremu, radnu površinu, upravljački panel i pripremu lima u našem radnom prostoru. Tako možete upoznati mesto na kome nastaju nosači, anker ploče, prirubnice i paneli koje izrađujemo.",
+      "Nalazimo se u Privrednikovoj 1, u industrijskoj zoni Novog Sada. Dolazak u pogon i preuzimanje izrađenih elemenata dogovaramo unapred. Za razgovor o projektu dovoljno je da nam pošaljete crtež ili skicu i osnovne podatke o materijalu."
+    ]
+  },
+  "piccante": {
+    "heading": "Prepoznatljiv motiv.<br>Izrađen u metalu.",
+    "lead": "Za restoran Piccante izradili smo metalni panel namenjen reklamnom totemu. Logotip i natpis izvedeni su laserskim sečenjem ravnog lima.",
+    "paragraphs": [
+      "Osnovni zadatak bio je da se vizuelni identitet restorana prenese na metalni panel. Natpis Piccante i prateći grafički motiv čine glavne elemente kompozicije. Njihove konture oblikovane su izrezima u limu, pa sam materijal postaje deo izgleda budućeg totema.",
+      "Izrada je obuhvatila pripremu digitalnog crteža i putanje sečenja, a zatim lasersko sečenje panela u našem pogonu. Fotografije upravljačkog ekrana prikazuju raspored motiva i natpisa, dok fotografije radnog stola beleže izrađeni element sa otvorenim konturama logotipa i slova.",
+      "Rezultat ovog posla je isečeni metalni panel za reklamni totem. Projekat pokazuje jednu od primena našeg lasera: izradu metalnih natpisa, logotipa i dekorativnih elemenata prema pripremljenom crtežu. U galeriji možete pogledati pripremu i izgled panela nakon sečenja."
+    ]
+  },
+  "project_card": {
+    "title": "Piccante",
+    "subtitle": "Metalni panel za reklamni totem",
+    "description": "Logotip i natpis restorana izvedeni laserskim sečenjem ravnog lima.",
+    "image": "piccante-panel-01.webp",
+    "image_alt": "Isečeni metalni panel sa logotipom i natpisom Piccante na radnom stolu.",
+    "link": "piccante.html",
+    "link_label": "Pogledajte projekat"
+  },
+  "piccante_process": [
+    {
+      "title": "Priprema crteža",
+      "text": "Priprema kontura logotipa, natpisa i panela za lasersko sečenje."
+    },
+    {
+      "title": "Putanja sečenja",
+      "text": "Raspored elemenata u programu i priprema putanje za rad mašine."
+    },
+    {
+      "title": "Lasersko sečenje",
+      "text": "Izrada kontura i otvora koji formiraju prepoznatljiv motiv restorana."
+    },
+    {
+      "title": "Izrađeni panel",
+      "text": "Metalni element sa isečenim natpisom i logotipom, prikazan na radnom stolu."
+    }
+  ],
+  "piccante_gallery": [
+    {
+      "image": "piccante-panel-01.webp",
+      "title": "Izrađeni panel",
+      "alt": "Metalni panel sa isečenim Piccante logotipom i natpisom na radnom stolu lasera."
+    },
+    {
+      "image": "piccante-panel-02.webp",
+      "title": "Logotip i natpis",
+      "alt": "Detalj laserski isečenog logotipa i slova Piccante na metalnom panelu."
+    },
+    {
+      "image": "piccante-panel-03.webp",
+      "title": "Panel na radnom stolu",
+      "alt": "Rukovanje izrađenim Piccante panelom uz podiznu opremu u pogonu."
+    },
+    {
+      "image": "piccante-priprema-02.webp",
+      "title": "Priprema kontura",
+      "alt": "Prikaz kontura Piccante logotipa, natpisa i panela u programu za sečenje."
+    },
+    {
+      "image": "piccante-priprema-01.webp",
+      "title": "Program na upravljačkom panelu",
+      "alt": "Upravljački ekran fiber lasera sa pripremom programa za Piccante panel."
+    },
+    {
+      "image": "piccante-priprema-03.webp",
+      "title": "Prikaz rada mašine",
+      "alt": "Ekran sa kamerama radnog prostora i programom sečenja Piccante panela."
+    }
+  ],
+  "workshop_gallery": [
+    {
+      "image": "pogon-laser-01.webp",
+      "title": "Fiber laser u pogonu",
+      "alt": "CHI-TECH CT3015D fiber laser i prostor za pripremu limova u pogonu METALON."
+    },
+    {
+      "image": "pogon-laser-02.webp",
+      "title": "Radni sto i kabina",
+      "alt": "Radni sto za metalne limove i zaštitna kabina fiber lasera."
+    },
+    {
+      "image": "pogon-laser-03.webp",
+      "title": "Radna površina za limove",
+      "alt": "Prednji pogled na radnu površinu i kabinu lasera CHI-TECH CT3015D."
+    },
+    {
+      "image": "pogon-radni-sto.webp",
+      "title": "Detalj radnog stola",
+      "alt": "Detalj nazubljenih nosača metalnog lima na radnom stolu lasera."
+    },
+    {
+      "image": "pogon-kabina.webp",
+      "title": "Ulaz u zaštitnu kabinu",
+      "alt": "Detalj otvora zaštitne kabine uz radni sto fiber lasera."
+    },
+    {
+      "image": "priprema-upravljacki-panel.webp",
+      "title": "Upravljačka stanica",
+      "alt": "Upravljačka stanica sa ekranom, tastaturom i komandama fiber lasera."
+    }
+  ],
+  "materials_section": {
+    "heading": "Crni lim, inox i aluminijum",
+    "intro": "Materijal biramo prema nameni elementa i podacima iz vašeg projekta. Za svaki upit usaglašavamo vrstu lima, debljinu, dimenzije i potrebnu količinu.",
+    "table_caption": "Pregled debljina za planiranje izrade",
+    "table_columns": [
+      "Materijal",
+      "Debljina lima",
+      "Tipične primene"
+    ],
+    "rows": [
+      [
+        "Crni lim / ugljenični čelik",
+        "1–16 mm",
+        "Anker ploče, ravni nosači, spojni i mašinski elementi"
+      ],
+      [
+        "Inox / nerđajući čelik",
+        "1–12 mm",
+        "Natpisi, paneli, poklopci i delovi prema nameni"
+      ],
+      [
+        "Aluminijumske legure",
+        "1–10 mm",
+        "Paneli, poklopci i laki metalni elementi"
+      ]
+    ],
+    "closing": "Za druge materijale ili debljine pošaljite nam podatke o projektu da razmotrimo mogućnosti izrade.",
+    "machine_facts": [
+      [
+        "Model",
+        "CHI-TECH CT3015D"
+      ],
+      [
+        "Tehnologija",
+        "CNC fiber laser"
+      ],
+      [
+        "Laserski izvor",
+        "Maxphotonics, 6 kW"
+      ],
+      [
+        "Radni format",
+        "3.000 × 1.500 mm"
+      ],
+      [
+        "Laserska glava",
+        "Raytools BM06K, automatsko fokusiranje"
+      ],
+      [
+        "Upravljanje",
+        "CypCut / FSCUT 4000E"
+      ],
+      [
+        "Radni prostor",
+        "Zaštitna kabina i izmenjivi stolovi"
+      ]
+    ]
+  },
+  "shared_copy": {
+    "company_relationship": "Ogranak mašinskog sektora kompanije Bulevar Company",
+    "home_about_heading": "Bulevar Company.<br>Posvećeni obradi metala.",
+    "home_about_text": "METALON je ogranak mašinskog sektora kompanije Bulevar Company. U pogonu u Novom Sadu laserski sečemo limove i pripremamo metalne elemente za konstrukcije, proizvodnju, natpise i dekorativne primene.",
+    "workshop_teaser_heading": "Upoznajte mesto<br>na kome nastaje vaš deo.",
+    "workshop_teaser_text": "Pogledajte naš fiber laser, radne stolove i prostor za pripremu limova u Privrednikovoj 1, Novi Sad.",
+    "workshop_teaser_link": "Pogledajte naš pogon",
+    "cta_heading": "Imate crtež ili ideju?",
+    "cta_text": "Pošaljite nam šta želite da izradite, uz materijal, debljinu i potrebnu količinu. Razgovarajmo o vašem sledećem projektu.",
+    "cta_label": "Zatražite ponudu",
+    "contact_person": "Boban Petrović",
+    "phone": "+381 64 82 60 465",
+    "phone_uri": "tel:+381648260465",
+    "email": "boban.petrovic@bulevar-company.rs",
+    "address": "Privrednikova 1, Industrijska zona, Novi Sad",
+    "contact_form_intro": "Unesite osnovne podatke o projektu da pripremite upit za naš tim.",
+    "contact_form_action": "Pripremi upit",
+    "contact_preview_title": "Vaš upit je pripremljen",
+    "contact_preview_action": "Otvori poruku za slanje",
+    "contact_preview_help": "Dodajte crteže u poruku i pošaljite nam upit.",
+    "contact_submit_status": "Upit je pripremljen. Otvorite poruku da je pošaljete."
+  },
+  "contact_faq": [
+    {
+      "question": "Šta je potrebno za ponudu?",
+      "answer": "Pošaljite crtež ili skicu sa dimenzijama, vrstu i debljinu materijala, potrebnu količinu i željeni rok. Ako imate CAD dokumentaciju, priložite je uz poruku."
+    },
+    {
+      "question": "Da li izrađujete pojedinačne komade?",
+      "answer": "Radimo pojedinačne komade i serije. Obim izrade, cenu i rok dogovaramo nakon pregleda vašeg zahteva."
+    },
+    {
+      "question": "Mogu li da pošaljem skicu?",
+      "answer": "Možete poslati skicu sa osnovnim dimenzijama i opisom namene. Na osnovu nje dogovaramo podatke i pripremu potrebne za sečenje."
+    },
+    {
+      "question": "Gde se nalazi pogon?",
+      "answer": "Na adresi Privrednikova 1, Industrijska zona, Novi Sad. Dolazak i preuzimanje izrađenih elemenata dogovaramo unapred."
+    }
+  ],
+  "seo_map": {
+    "index.html": {
+      "primary_intent": "Usluga laserskog sečenja metala u Novom Sadu",
+      "supporting_topics": [
+        "sečenje lima po crtežu",
+        "fiber laser",
+        "crni lim",
+        "inox",
+        "aluminijum"
+      ],
+      "internal_links": [
+        "usluge.html",
+        "tehnologija.html",
+        "piccante.html",
+        "nas-pogon.html",
+        "o-nama.html",
+        "kontakt.html"
+      ]
+    },
+    "usluge.html": {
+      "primary_intent": "Koje metalne elemente METALON može da izradi",
+      "supporting_topics": [
+        "anker ploče",
+        "ravni nosači",
+        "prirubnice",
+        "elementi za prefabrikaciju",
+        "metalni natpisi",
+        "paneli za toteme"
+      ],
+      "internal_links": [
+        "tehnologija.html",
+        "piccante.html",
+        "kontakt.html"
+      ]
+    },
+    "tehnologija.html": {
+      "primary_intent": "Materijali, debljine lima i mogućnosti fiber lasera",
+      "supporting_topics": [
+        "CHI-TECH CT3015D",
+        "6 kW",
+        "3000 × 1500 mm",
+        "sečenje čelika",
+        "sečenje inoxa",
+        "sečenje aluminijuma"
+      ],
+      "internal_links": [
+        "usluge.html",
+        "nas-pogon.html",
+        "kontakt.html"
+      ]
+    },
+    "galerija.html": {
+      "primary_intent": "Primer izrađenog metalnog elementa",
+      "supporting_topics": [
+        "Piccante",
+        "panel za totem",
+        "lasersko sečenje logotipa"
+      ],
+      "internal_links": [
+        "piccante.html",
+        "kontakt.html"
+      ]
+    },
+    "piccante.html": {
+      "primary_intent": "Kako je izrađen Piccante metalni panel za totem",
+      "supporting_topics": [
+        "metalni natpis",
+        "laserski isečen logotip",
+        "priprema crteža",
+        "izrađeni panel"
+      ],
+      "internal_links": [
+        "galerija.html",
+        "usluge.html#reklame",
+        "nas-pogon.html",
+        "kontakt.html"
+      ]
+    },
+    "nas-pogon.html": {
+      "primary_intent": "Oprema i lokacija pogona za lasersko sečenje",
+      "supporting_topics": [
+        "Privrednikova 1",
+        "industrijska zona Novi Sad",
+        "CHI-TECH",
+        "radni sto",
+        "priprema lima"
+      ],
+      "internal_links": [
+        "tehnologija.html",
+        "o-nama.html",
+        "piccante.html",
+        "kontakt.html"
+      ]
+    },
+    "o-nama.html": {
+      "primary_intent": "Ko stoji iza usluga METALON i veza sa Bulevar Company",
+      "supporting_topics": [
+        "ogranak mašinskog sektora",
+        "Bulevar Company",
+        "metalni elementi po crtežu",
+        "Novi Sad"
+      ],
+      "internal_links": [
+        "usluge.html",
+        "nas-pogon.html",
+        "kontakt.html"
+      ]
+    },
+    "kontakt.html": {
+      "primary_intent": "Kontakt i slanje zahteva za ponudu",
+      "supporting_topics": [
+        "Boban Petrović",
+        "telefon",
+        "e-mail",
+        "Privrednikova 1",
+        "crtež",
+        "materijal",
+        "količina"
+      ],
+      "internal_links": [
+        "usluge.html",
+        "tehnologija.html",
+        "nas-pogon.html"
+      ]
+    }
+  },
+  "seo_sources": [
+    {
+      "title": "Creating helpful, reliable, people-first content",
+      "publisher": "Google Search Central",
+      "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+      "checked_date": "2026-12-28",
+      "citation_ref": "turn194151217view0",
+      "recommendation": "Sadržaj treba da odgovori na stvarne potrebe posetioca, da sadrži originalne informacije i jasne naslove. Zato projekat Piccante ima sopstveni opis, usluge konkretne primene, a O nama proverljivu vezu sa kompanijom. Ne dodavati izmišljenu istoriju, reference ili kvotu teksta radi rangiranja."
+    },
+    {
+      "title": "Optimizing your website for generative AI features on Google Search",
+      "publisher": "Google Search Central",
+      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "checked_date": "2026-12-28",
+      "citation_ref": "turn194151217view1",
+      "recommendation": "Za Google AI prikaze primenjuju se osnove kvalitetnog sadržaja i SEO-a: jasna struktura, tačne informacije, razumljiv tekst i relevantne slike. Poseban stil pisanja za AI, posebna schema ili llms.txt nisu potrebni. Ne obećavati rangiranje niti pojavljivanje u AI odgovorima."
+    },
+    {
+      "title": "General structured data guidelines",
+      "publisher": "Google Search Central",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+      "checked_date": "2026-12-28",
+      "citation_ref": "turn194151217view2",
+      "recommendation": "Strukturirani podaci treba da odgovaraju vidljivom sadržaju i stvarnoj nameni stranice. Koristiti tačan naziv, kontakt, adresu i vezu sa Bulevar Company; ne dodavati ocene, recenzije, radno vreme ili druge nepotvrđene podatke. Proveriti JSON-LD, uz razumevanje da ispravan zapis ne garantuje prošireni rezultat."
+    }
+  ],
+  "editor_notes_not_for_site": {
+    "title_format": "Polja title su bez završnog dodatka | METALON, jer ga postojeći page() već dodaje. Ne dodavati dupli naziv.",
+    "navigation": [
+      "Početna",
+      "Usluge",
+      "Materijali i laser",
+      "Naši radovi",
+      "Naš pogon",
+      "O nama",
+      "Kontakt"
+    ],
+    "project_detail_navigation": "Piccante je detalj projekta dostupan preko jedine kartice Naši radovi; ne treba dodatna glavna stavka menija.",
+    "gallery_structure": "Naši radovi sadrži jednu karticu Piccante. Šest projektnih fotografija ide na piccante.html, šest fotografija opreme i pogona na nas-pogon.html. Ne ponavljati isti dugačak opis uz svaku fotografiju; kratki nazivi i alt tekstovi imaju različite uloge.",
+    "confirmed_scope": "Piccante materijal dokumentuje izradu metalnog panela za totem. Ne navoditi završnu montažu, postavljanje na lokaciji restorana, osvetljenje, farbanje, vrstu metala, dimenzije ili rok koji nisu potvrđeni.",
+    "capacity_copy": "Javni pregled koristi potvrđene osnovne raspone 1–16 / 1–12 / 1–10 mm i ne reklamira granične vrednosti 20–22 / 14 / 12 mm kao redovnu proizvodnju. Opciono preskočiti tabelu ako se rasponi ne žele u javnom sadržaju; nikada ih ne predstaviti kao bezuslovnu garanciju za svaki crtež.",
+    "contact_ui": "Kratke poruke ostaju iskrene o pripremi i slanju upita, bez tehničkog objašnjavanja sistema. Ne prikazivati 'poruka je poslata' jer postojeći obrazac priprema poruku za e-mail aplikaciju.",
+    "schema_plan": "Predlog implementacije: jedna dosledna identifikacija METALON kao LocalBusiness sa parentOrganization Bulevar Company, uz zasebnu identifikaciju svake WebPage. AboutPage za O nama, ContactPage za Kontakt, CollectionPage za Naši radovi i obična projektna WebPage za Piccante. BreadcrumbList neka prati vidljivu putanju. Ovi tipovi su organizacioni predlog, ne obećanje posebnih Google prikaza.",
+    "schema_claims": "Naziv i opis moraju govoriti ogranak, ne brend. Ne izmišljati legalName za zasebno pravno lice, broj zaposlenih, osnivanje, geo koordinate, radno vreme, sertifikate, recenzije ili ocene. Postojeći footer/header odnosi sa Bulevar Company dovoljan su vidljivi oslonac.",
+    "publishing": "Canonical, og:url, og:image i URL-ovi u strukturiranim podacima treba da koriste stvarni HTTPS origin objavljenog sajta. Ne tretirati slobodan, ali neregistrovan domen kao aktivan i u vlasništvu kompanije.",
+    "seo_editorial": "Osam stranica ima različitu svrhu; sadržaj ne umnožavati po varijacijama istih ključnih reči. Zadržati nazive materijala, usluge, lokaciju i kontakt kao običan vidljivi tekst. Ova mapa ne koristi meta keywords."
+  }
+}

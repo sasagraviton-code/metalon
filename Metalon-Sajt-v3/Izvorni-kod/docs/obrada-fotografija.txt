@@ -1,0 +1,19 @@
+METALON — obrađene fotografije
+
+Fotografije su obrađene na osnovu originalnih snimaka naručioca. Primena AI alata za fotografsku obradu obuhvata tonalitet, balans bele, kontrast, boje i oštrinu. Obrada je namenjena promotivnoj prezentaciji. Glavni prizori, Piccante panel i izgled opreme su očuvani. Fina tekstura, sitna slova na ekranima i male etikete mogu biti rekonstruisani; za čitanje tačnih tehničkih podataka koristite originalne snimke i specifikaciju mašine. Neobrađeni izvori uključeni su u folder Originali.
+
+JPG datoteke u folderu Obradjene-JPG imaju do 4.096 px po dužoj strani. To su veliki izvozi iz obrade; uvećanje ne pretvara izvorne snimke u nativno snimljene 4K fotografije. Izvorni snimci korisnika imaju 1.367 x 2.048 px.
+
+DSC01669.webp: izvor obrade 1025 x 1534 px; izvoz 2737 x 4096 px.
+DSC01670.webp: izvor obrade 1024 x 1536 px; izvoz 2731 x 4096 px.
+DSC01671.webp: izvor obrade 1024 x 1535 px; izvoz 2732 x 4096 px.
+DSC01672.webp: izvor obrade 1024 x 1535 px; izvoz 2732 x 4096 px.
+DSC01673.webp: izvor obrade 1024 x 1535 px; izvoz 2732 x 4096 px.
+DSC01674.webp: izvor obrade 1024 x 1536 px; izvoz 2731 x 4096 px.
+DSC01675.webp: izvor obrade 1025 x 1535 px; izvoz 2735 x 4096 px.
+DSC01676.webp: izvor obrade 1025 x 1535 px; izvoz 2735 x 4096 px.
+DSC01677.webp: izvor obrade 1025 x 1535 px; izvoz 2735 x 4096 px.
+DSC01678.webp: izvor obrade 1025 x 1535 px; izvoz 2735 x 4096 px.
+DSC01679.webp: izvor obrade 1024 x 1535 px; izvoz 2732 x 4096 px.
+DSC01680.webp: izvor obrade 1025 x 1535 px; izvoz 2735 x 4096 px.
+DSC01681.webp: izvor obrade 1025 x 1535 px; izvoz 2735 x 4096 px.

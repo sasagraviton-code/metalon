@@ -1,0 +1,23 @@
+METALON — SAJT v3
+28.12.2026.
+
+Raspakujte ceo ZIP i otvorite METALON/index.html.
+
+ONLINE PREGLED
+https://metalon-lasersko-secenje.sasabns.chatgpt.site
+
+OBJAVLJIVANJE NA HOSTINGU
+Prenesite samo sadržaj foldera METALON u javni koren hostinga.
+index.html treba da bude u korenu. Uključite HTTPS.
+
+ODRŽAVANJE
+Izvorni-kod sadrži generator stranica, podešavanja i dokumentaciju.
+Za izmenu generatorom kopirajte folder METALON u Izvorni-kod/dist,
+a zatim iz foldera Izvorni-kod pokrenite python3 build_site.py.
+Pri promeni domena izmenite site_url u site-config.json i obnovite HTML.
+Detaljna uputstva nalaze se u Izvorni-kod/docs/UPUTSTVO.txt.
+
+SADRŽAJ PAKETA
+METALON: osam stranica, pomoćna 404 stranica i svi potrebni resursi.
+Logo: vektorski i PNG logotipi.
+Izvorni-kod: generator, podešavanja i dokumentacija za održavanje.
